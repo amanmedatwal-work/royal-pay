@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | Royal Pay</title>
+    <meta name="description" content="Get in touch with the Royal Pay support and sales team.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <style>
+        .page-header {
+            padding: 160px 0 80px;
+            background: var(--bg-alt);
+            text-align: center;
+        }
+        .page-title {
+            font-size: 48px;
+            margin-bottom: 24px;
+        }
+        .contact-section {
+            padding: 80px 0;
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+        }
+        .contact-info h3 {
+            font-size: 28px;
+            margin-bottom: 24px;
+        }
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+        .info-icon {
+            width: 48px;
+            height: 48px;
+            background: rgba(28, 100, 242, 0.1);
+            color: var(--primary-color);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            flex-shrink: 0;
+        }
+        .info-details h4 {
+            font-size: 18px;
+            margin-bottom: 4px;
+        }
+        .info-details p {
+            color: var(--text-muted);
+        }
+        .contact-form {
+            background: white;
+            padding: 40px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--border-color);
+        }
+        .form-group {
+            margin-bottom: 24px;
+        }
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        .form-control {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            font-family: inherit;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(28, 100, 242, 0.1);
+        }
+        textarea.form-control {
+            resize: vertical;
+            min-height: 120px;
+        }
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Royal Pay Logo" class="brand-logo"> Royal Pay
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#" class="btn btn-outline">Login</a>
+                <a href="#" class="btn btn-primary">Sign Up</a>
+                <button class="btn btn-secondary openDownloadModal" style="padding: 10px 16px;">
+                    <i class='bx bx-download'></i>
+                </button>
+                <div class="mobile-menu-toggle">
+                    <i class='bx bx-menu'></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Get in <span class="text-gradient">Touch</span></h1>
+            <p class="hero-subtitle" style="margin: 0 auto;">Our team is here to help you scale your business globally.</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="contact-section">
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <h3>We'd love to hear from you</h3>
+                <p style="color: var(--text-muted); margin-bottom: 48px;">Whether you have a question about features, pricing, need a demo, or anything else, our team is ready to answer all your questions.</p>
+                
+                <div class="info-item">
+                    <div class="info-icon"><i class='bx bx-envelope'></i></div>
+                    <div class="info-details">
+                        <h4>Email Us</h4>
+                        <p>support@royalpay.com</p>
+                        <p>sales@royalpay.com</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-icon"><i class='bx bx-phone'></i></div>
+                    <div class="info-details">
+                        <h4>Call Us</h4>
+                        <p>+1 (555) 123-4567</p>
+                        <p>Mon-Fri, 9am - 6pm EST</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-icon"><i class='bx bx-map'></i></div>
+                    <div class="info-details">
+                        <h4>Visit Us</h4>
+                        <p>123 Innovation Drive<br>Tech District, NY 10001</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <form onsubmit="event.preventDefault(); alert('Thank you for contacting Royal Pay. We will get back to you shortly.');">
+                    <div class="form-group">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" class="form-control" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" class="form-control" placeholder="john@company.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Subject</label>
+                        <select class="form-control" required>
+                            <option value="">Select a topic</option>
+                            <option value="sales">Sales Inquiry</option>
+                            <option value="support">Technical Support</option>
+                            <option value="partnership">Partnership</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" placeholder="How can we help you?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <img src="images/logo.png" alt="Royal Pay Logo" class="brand-logo"> Royal Pay
+                </div>
+                <p>The modern payment infrastructure for growing businesses worldwide.</p>
+                <button class="btn btn-primary openDownloadModal" style="margin-bottom: 24px;">
+                    <i class='bx bx-download'></i> Download App
+                </button>
+                <div class="social-links">
+                    <a href="#"><i class='bx bxl-twitter'></i></a>
+                    <a href="#"><i class='bx bxl-linkedin'></i></a>
+                    <a href="#"><i class='bx bxl-github'></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="link-column">
+                    <h4>Products</h4>
+                    <a href="#">Payment Gateway</a>
+                    <a href="#">Payouts</a>
+                    <a href="#">Subscriptions</a>
+                    <a href="#">Invoicing</a>
+                </div>
+                <div class="link-column">
+                    <h4>Developers</h4>
+                    <a href="#">Documentation</a>
+                    <a href="#">API Reference</a>
+                    <a href="#">Status</a>
+                    <a href="#">Libraries</a>
+                </div>
+                <div class="link-column">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Royal Pay. All rights reserved.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Download Modal -->
+    <div class="modal-overlay" id="downloadModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Download Royal Pay</h3>
+                <button class="close-modal" id="closeDownloadModal"><i class='bx bx-x'></i></button>
+            </div>
+            <div class="modal-body">
+                <p>Choose your platform to get the official Royal Pay app.</p>
+                <div class="download-options">
+                    <a href="#" class="download-btn">
+                        <i class='bx bxl-apple'></i>
+                        <div>
+                            <span>Download on the</span>
+                            <strong>App Store</strong>
+                        </div>
+                    </a>
+                    <a href="#" class="download-btn">
+                        <i class='bx bxl-play-store'></i>
+                        <div>
+                            <span>GET IT ON</span>
+                            <strong>Google Play</strong>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

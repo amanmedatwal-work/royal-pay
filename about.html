@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Royal Pay</title>
+    <meta name="description" content="Learn more about Royal Pay and our mission to revolutionize business payments.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Using Boxicons for icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <style>
+        .page-header {
+            padding: 160px 0 80px;
+            background: var(--bg-alt);
+            text-align: center;
+        }
+        .page-title {
+            font-size: 48px;
+            margin-bottom: 24px;
+        }
+        .about-content {
+            padding: 80px 0;
+        }
+        .about-content p {
+            font-size: 18px;
+            color: var(--text-muted);
+            margin-bottom: 24px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Royal Pay Logo" class="brand-logo"> Royal Pay
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Sign Up</a>
+                <button class="btn btn-secondary openDownloadModal" style="padding: 10px 16px;">
+                    <i class='bx bx-download'></i>
+                </button>
+                <div class="mobile-menu-toggle">
+                    <i class='bx bx-menu'></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">About <span class="text-gradient">Royal Pay</span></h1>
+            <p class="hero-subtitle" style="margin: 0 auto;">We are on a mission to simplify financial operations for businesses globally.</p>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <section class="about-content">
+        <div class="container">
+            <h2>Our Story</h2>
+            <p>Founded in 2026, Royal Pay was built out of the frustration of dealing with slow, complex, and expensive payment gateways. We wanted a solution that just works—lightning fast, secure, and developer-friendly.</p>
+            <p>Today, Royal Pay serves thousands of merchants, processing millions of transactions daily with a 99.99% uptime guarantee. We believe that managing money should be the easiest part of running your business.</p>
+            
+            <h2 style="margin-top: 48px;">Our Values</h2>
+            <div class="features-grid" style="margin-top: 32px;">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class='bx bx-lock-alt'></i></div>
+                    <h3>Trust First</h3>
+                    <p>Security and transparency are at the core of everything we build.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class='bx bx-rocket'></i></div>
+                    <h3>Innovation</h3>
+                    <p>We constantly push the boundaries of financial technology.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container cta-container">
+            <div class="cta-content">
+                <h2>Ready to transform your payment experience?</h2>
+                <p>Join thousands of businesses that trust Royal Pay for their financial operations.</p>
+            </div>
+            <div class="cta-actions">
+                <a href="register.html" class="btn btn-primary btn-lg">Create Free Account</a>
+                <a href="contact.html" class="btn btn-outline-light btn-lg">Contact Sales</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <img src="images/logo.png" alt="Royal Pay Logo" class="brand-logo"> Royal Pay
+                </div>
+                <p>The modern payment infrastructure for growing businesses worldwide.</p>
+                <button class="btn btn-primary openDownloadModal" style="margin-bottom: 24px;">
+                    <i class='bx bx-download'></i> Download App
+                </button>
+                <div class="social-links">
+                    <a href="#"><i class='bx bxl-twitter'></i></a>
+                    <a href="#"><i class='bx bxl-linkedin'></i></a>
+                    <a href="#"><i class='bx bxl-github'></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="link-column">
+                    <h4>Products</h4>
+                    <a href="index.html">Payment Gateway</a>
+                    <a href="#">Payouts</a>
+                    <a href="#">Subscriptions</a>
+                    <a href="#">Invoicing</a>
+                </div>
+                <div class="link-column">
+                    <h4>Developers</h4>
+                    <a href="#">Documentation</a>
+                    <a href="#">API Reference</a>
+                    <a href="#">Status</a>
+                    <a href="#">Libraries</a>
+                </div>
+                <div class="link-column">
+                    <h4>Company</h4>
+                    <a href="about.html">About Us</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Blog</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Royal Pay. All rights reserved.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Download Modal -->
+    <div class="modal-overlay" id="downloadModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Download Royal Pay</h3>
+                <button class="close-modal" id="closeDownloadModal"><i class='bx bx-x'></i></button>
+            </div>
+            <div class="modal-body">
+                <p>Choose your platform to get the official Royal Pay app.</p>
+                <div class="download-options">
+                    <a href="#" class="download-btn">
+                        <i class='bx bxl-apple'></i>
+                        <div>
+                            <span>Download on the</span>
+                            <strong>App Store</strong>
+                        </div>
+                    </a>
+                    <a href="#" class="download-btn">
+                        <i class='bx bxl-play-store'></i>
+                        <div>
+                            <span>GET IT ON</span>
+                            <strong>Google Play</strong>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
